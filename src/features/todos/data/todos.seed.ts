@@ -1,0 +1,148 @@
+import type { Todo } from '../types/todo.types';
+
+/**
+ * Local dummy dataset. Consumed only by the Repository layer — never
+ * imported directly by hooks, pages, or components. Swapping the app to a
+ * real backend means deleting this file and the dummy branch in
+ * `todos.repository.ts`; nothing else changes.
+ */
+function daysFromNow(days: number): string {
+  const date = new Date();
+  date.setDate(date.getDate() + days);
+  return date.toISOString();
+}
+
+export const todosSeed: Todo[] = [
+  {
+    id: 'todo_1',
+    title: 'Prepare Q3 architecture review deck',
+    description: 'Summarize the migration to the feature-based structure for stakeholders.',
+    priority: 'high',
+    status: 'in_progress',
+    category: 'work',
+    dueDate: daysFromNow(0),
+    createdAt: daysFromNow(-6),
+    updatedAt: daysFromNow(-1),
+  },
+  {
+    id: 'todo_2',
+    title: 'Review pull request #482',
+    description: 'Focus on the TanStack Query cache invalidation changes.',
+    priority: 'medium',
+    status: 'pending',
+    category: 'work',
+    dueDate: daysFromNow(0),
+    createdAt: daysFromNow(-2),
+    updatedAt: daysFromNow(-2),
+  },
+  {
+    id: 'todo_3',
+    title: 'Renew gym membership',
+    description: 'Membership expires at the end of the month.',
+    priority: 'low',
+    status: 'pending',
+    category: 'health',
+    dueDate: daysFromNow(4),
+    createdAt: daysFromNow(-10),
+    updatedAt: daysFromNow(-10),
+  },
+  {
+    id: 'todo_4',
+    title: 'Buy groceries for the week',
+    description: 'Milk, eggs, spinach, chicken, oats.',
+    priority: 'low',
+    status: 'completed',
+    category: 'shopping',
+    dueDate: daysFromNow(-1),
+    createdAt: daysFromNow(-3),
+    updatedAt: daysFromNow(-1),
+  },
+  {
+    id: 'todo_5',
+    title: 'Finish TypeScript generics course',
+    description: 'Complete modules 7–9 on conditional and mapped types.',
+    priority: 'medium',
+    status: 'in_progress',
+    category: 'learning',
+    dueDate: daysFromNow(7),
+    createdAt: daysFromNow(-14),
+    updatedAt: daysFromNow(-2),
+  },
+  {
+    id: 'todo_6',
+    title: 'Plan sister\u2019s birthday dinner',
+    description: 'Book a table for 8 at a restaurant downtown.',
+    priority: 'medium',
+    status: 'pending',
+    category: 'personal',
+    dueDate: daysFromNow(3),
+    createdAt: daysFromNow(-5),
+    updatedAt: daysFromNow(-5),
+  },
+  {
+    id: 'todo_7',
+    title: 'Fix production logging bug',
+    description: 'Logs are missing request IDs after the last deploy.',
+    priority: 'high',
+    status: 'pending',
+    category: 'work',
+    dueDate: daysFromNow(-2),
+    createdAt: daysFromNow(-4),
+    updatedAt: daysFromNow(-4),
+  },
+  {
+    id: 'todo_8',
+    title: 'Annual health checkup',
+    description: 'Schedule with Dr. Iyer, bring last year\u2019s bloodwork.',
+    priority: 'medium',
+    status: 'pending',
+    category: 'health',
+    dueDate: daysFromNow(10),
+    createdAt: daysFromNow(-8),
+    updatedAt: daysFromNow(-8),
+  },
+  {
+    id: 'todo_9',
+    title: 'Write onboarding docs for new hires',
+    description: 'Cover repo structure, local setup, and PR conventions.',
+    priority: 'high',
+    status: 'completed',
+    category: 'work',
+    dueDate: daysFromNow(-5),
+    createdAt: daysFromNow(-12),
+    updatedAt: daysFromNow(-5),
+  },
+  {
+    id: 'todo_10',
+    title: 'Order new standing desk',
+    description: 'Compare two models before ordering.',
+    priority: 'low',
+    status: 'pending',
+    category: 'shopping',
+    dueDate: daysFromNow(6),
+    createdAt: daysFromNow(-1),
+    updatedAt: daysFromNow(-1),
+  },
+  {
+    id: 'todo_11',
+    title: 'Read \u201cDesigning Data-Intensive Applications\u201d ch. 5',
+    description: 'Replication chapter — take notes on quorum reads/writes.',
+    priority: 'low',
+    status: 'in_progress',
+    category: 'learning',
+    dueDate: daysFromNow(2),
+    createdAt: daysFromNow(-9),
+    updatedAt: daysFromNow(-3),
+  },
+  {
+    id: 'todo_12',
+    title: 'Submit expense report',
+    description: 'Conference travel from last month.',
+    priority: 'medium',
+    status: 'completed',
+    category: 'work',
+    dueDate: daysFromNow(-3),
+    createdAt: daysFromNow(-7),
+    updatedAt: daysFromNow(-3),
+  },
+];
