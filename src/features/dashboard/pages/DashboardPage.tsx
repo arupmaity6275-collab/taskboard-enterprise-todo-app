@@ -14,6 +14,7 @@ import { useTodos } from '@/features/todos/hooks/useTodos';
 import { PRIORITY_META, STATUS_META } from '@/features/todos/constants/todo.constants';
 import { isDueToday } from '@/shared/utils/date.utils';
 import { StatCard } from '../components/StatCard';
+import Profile from "./Profile";
 
 export function DashboardPage() {
   const { user } = useAuth();
@@ -40,6 +41,9 @@ export function DashboardPage() {
         <h1 className="text-2xl font-medium text-ink-900">Welcome back, {firstName}</h1>
         <p className="text-sm text-ink-500">Here's where things stand across your todos today.</p>
       </motion.div>
+
+      {/* Profile Component */}
+      <Profile />
 
       {statsLoading ? (
         <Loader label="Loading dashboard…" />
